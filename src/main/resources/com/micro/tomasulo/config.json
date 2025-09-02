@@ -1,0 +1,57 @@
+{
+  "memory": {
+    "0": 2,
+    "8": 8,
+    "16": 16,
+    "20": 20,
+    "24": 24,
+    "32": 32,
+    "40": 40
+  },
+  "cache": {
+    "cacheSize": 64,
+    "blockSize": 4,
+    "hitLatency": 1,
+    "missPenalty": 4
+  },
+  "registerFile": {
+    "F0": { "tag": null, "value": 2 },
+    "F1": { "tag": null, "value": 10 },
+    "F2": { "tag": null, "value": 20 },
+    "F3": { "tag": null, "value": 30 },
+    "F4": { "tag": null, "value": 40 },
+    "F5": { "tag": null, "value": 50 },
+    "F6": { "tag": null, "value": 40 },
+    "F7": { "tag": null, "value": 30 },
+    "F8": { "tag": null, "value": 20 },
+    "F9": { "tag": null, "value": 10 },
+    "F10": { "tag": null, "value": 0 },
+    "R1": { "tag": null, "value": 0 },
+    "R2": { "tag": null, "value": 0 },
+    "R3": { "tag": null, "value": 0 }
+  },
+  "operations": {
+    "DADDI": 1,
+    "DSUBI": 1,
+    "ADD.D": 2,
+    "ADD.S": 2,
+    "SUB.D": 2,
+    "SUB.S": 2,
+    "MUL.D": 4,
+    "MUL.S": 4,
+    "DIV.D": 4,
+    "DIV.S": 4
+  },
+  "functionalUnits": {
+    "adders": 2,
+    "multipliers": 4
+  },
+  "reservationStations": {
+    "adders": 2,
+    "multipliers": 4
+  },
+  "buffers": {
+    "load": 4,
+    "store": 4
+  }
+}
